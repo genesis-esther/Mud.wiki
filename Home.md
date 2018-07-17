@@ -3,12 +3,11 @@ Welcome to the Mud wiki!
 # Main Features
 <div>
    <p> * Base Game </p>
-    &nbsp; 1. Expanding wild <br/>
-    &nbsp; 2. Two or more Wild symbol trigger free spins
+    &nbsp; (*๓´╰╯`๓)♡ <br/>
 </div>
 
 ***
 <div>
    <p> * Free Spins </p>
-    &nbsp; 1. Super Symbol <br/>
+    &nbsp; ε٩(๑> ₃ <)7з <br/>
 </div>
