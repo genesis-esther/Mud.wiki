@@ -9,5 +9,5 @@ Welcome to the Mud wiki!
 ***
 <div>
    <p> * Free Spins </p>
-    &nbsp; ε٩(๑> ₃ /<)7з 
+    &nbsp; ε٩(๑> ₃ /</)/7/з 
 </div>
