@@ -3,11 +3,11 @@ Welcome to the Mud wiki!
 # Main Features
 <div>
    <p> * Base Game </p>
-    &nbsp; (*๓´╰╯`๓)♡ <br/>
+    &nbsp; (*๓´╰╯`๓)♡ 
 </div>
 
 ***
 <div>
    <p> * Free Spins </p>
-    &nbsp; ε٩(๑> ₃ <)7з <br/>
+    &nbsp; ε٩(๑> ₃ <)7з 
 </div>
